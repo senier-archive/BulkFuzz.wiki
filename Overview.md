@@ -11,7 +11,7 @@ Steps to be done for bulk app analysis
 5. Testing
    * Test results are inserted into `results` table (resultid, appid, appversion, timestamp, result)
    * When testing:
-       * `SELECT apps.id, ..., results.result AS result FROM applications AS apps LEFT JOIN results ON apps.appid = results.appid AND apps.appversion = results.appversion WHERE result IS NULL`
+       * `SELECT apps.id, ..., results.result AS result FROM apps LEFT JOIN results ON apps.appid = results.appid AND apps.versioncode = results.versioncode WHERE result IS NULL OR result = 'to-be-tested'`
        * Test requests could be triggered if result is set to 'to_be_tested' manually and the above query adopted to pick this up in addition to NULL
        * Download all APKs from the above list
    * Run test script with timestamp as argument
