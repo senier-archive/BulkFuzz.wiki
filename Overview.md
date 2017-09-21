@@ -13,7 +13,8 @@ Steps to be done for bulk app analysis
    * Test results are inserted into `results` table (resultid, appid, appversion, timestamp, result)
    * When testing:
        * `SELECT apps.id, ..., results.result AS result FROM apps LEFT JOIN results ON apps.appid = results.appid AND apps.versioncode = results.versioncode WHERE result IS NULL OR result = 'to-be-tested'`
-   * Run test script with timestamp as argument
+       * Generate APK list from query
+   * Run test script with APK list and timestamp as argument
        * TODO: Restructure log files to be per-app
        * TODO: Accept timestamp on command line
        * Put log files into directory named by <applications.apkname>_<applications.appversion>_<timestamp>/
