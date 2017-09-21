@@ -18,13 +18,13 @@ Steps to be done for bulk app analysis
        * TODO: Restructure log files to be per-app
        * TODO: Accept timestamp on command line
        * TODO: Read APKs from file list
-       * Put log files into directory named by <applications.apkname>/<applications.appversion>/<timestamp>/
+       * Put log files into directory named by `<applications.apkname>/<applications.appversion>/<timestamp>/`
        * Put result.xml into log directory (contains result, timestamp)
 
 6. Results
    * Update `results` table:
        * For every tested app:
-            * Get result from result.xml for respective app from <applications.apkname>_<applications.appversion>_<timestamp>/result.xml
+            * Get result from result.xml for respective app from `<applications.apkname>/<applications.appversion>/<timestamp>/result.xml`
             * Insert result and timestamp into table
 
 7. Generate website
